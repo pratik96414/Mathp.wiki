@@ -1,4 +1,5 @@
 Lagranges interpolation formula 
+
 [2]: n=int(input('Enter the number of data points:'))
 
 x=np.zeros((n))
